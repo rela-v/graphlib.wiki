@@ -1,8 +1,6 @@
-# Overview
-
 If you're here looking for a packaged solution that can spin up a RADIUS+PAP enabled database server written in C: welcome, you're in the right place! This is the Graphlib Wiki ("the Wiki"), a wiki for the graphlib repo hosted on GitHub, which does exactly what you came looking for. This is and will always be a WIP, because I (rela-v) want to leave behind something that lasts in the open-source community because of all its done for me in my life.
 
-## What is the Goal?
+# What is the Goal?
 
 Graphlib as a project, eventually, will be a few things: 1) A Docker container which has a RADIUS+PAP-capable graphQL queryable database server written in C, called "Graphlib Server", 2) A client-side application which can interact with the server by issuing graphQL commands, and 3) Documentation which describes both.
 
@@ -12,7 +10,7 @@ There are a few principles that I admire in other code that I want to see in thi
 2. Excellent Community (see: the Apache Software Foundation)
 3. Excellent Functionality (see: the JavaScript language)
 
-## History and Manifesto
+# History and Manifesto
 
 I want to tell you a brief story of who I am and how I started to develop this solution. My name is Rela - I started my journey in graduate school when I started to think about how I thought. I began to think less about things I hated: bureaucratic hierarchy, busy-work, and tradition; and more about things I loved: egalitarianism, fulfillment of dreams, and anti-dogma. I dipped my toes into software, where I found that a lot of people shared these ideals, especially in the open source community. 
 
@@ -24,7 +22,7 @@ What does this all have to do with creating a database server in C? C is an inte
 
 Your day, today, is unlike any other day. The future is soon here, and if you haven't heard it before, now you have, and in this lies a question of what you will do about it.
 
-## What Can We Do?
+# What Can We Do?
 
 I will continue to develop this, and I am overjoyed you're here. If you want to contribute, just check out the [CODE_OF_CONDUCT.md](https://github.com/rela-v/graphlib/blob/main/CODE_OF_CONDUCT.md) and agree to it, and then go ahead and read the [CONTRIBUTING.md](https://github.com/rela-v/graphlib/blob/main/CONTRIBUTING.md) file for instructions. This Wiki is part of the project, so feel free after doing those two things to contribute to the Wiki as well.
 
